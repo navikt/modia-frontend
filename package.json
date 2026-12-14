@@ -22,7 +22,7 @@
     "@opentelemetry/auto-instrumentations-node": "^0.80.0",
     "@opentelemetry/sdk-node": "^0.221.0",
     "@opentelemetry/sdk-trace-node": "^2.12.0",
-    "hono": "^4.12.34",
+    "hono": "^4.13.27",
     "pino": "^10.4.0",
     "pino-socket": "^8.0.0",
     "prom-client": "^15.1.3",
