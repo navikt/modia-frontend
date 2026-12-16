@@ -29,7 +29,7 @@
     "unleash-client": "^6.12.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@types/bun": "latest",
     "globals": "^17.15.0",
     "pino-pretty": "^13.2.0",
